@@ -21,7 +21,7 @@ import streamlit as st
 import plotly.graph_objects as go
 warnings.filterwarnings("ignore")
 
-PKG_PATH = r"G:\My Drive\NEU\research\research\Kim project 3\NEW SYSTEM\Results\18- GUI\GPR_package.pkl"
+PKG_PATH = "GPR_package.pkl"
 PI_LEVEL = 0.90
 PI_BY_REACTOR = True         # True: interval factor f calibrated per reactor type (batch /
                              # flow-through); False or older package: one pooled factor
